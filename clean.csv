@@ -1,0 +1,14 @@
+transaction_id,date,category,description,amount,is_imputed
+TXN-1001,2026-11-02,Supplies,Chart paper and markers,240.5,False
+TXN-1002,2026-11-03,Refreshments,Tea and biscuits for committee meet,300.0,False
+TXN-1003,2026-11-05,Events,Auditorium mic battery pack,180.0,False
+TXN-1004,2026-11-06,Supplies,Printer ink cartridge,650.0,False
+TXN-1005,2026-11-08,Events,Guest speaker memento,450.0,False
+TXN-1006,2026-11-10,Refreshments,Samosas for workshop volunteers,520.0,False
+TXN-1007,2026-11-11,Supplies,Lanyards and badge holders,258.0,True
+TXN-1008,2026-11-12,Events,Stage backdrop banner print,1200.0,False
+TXN-1009,2026-11-14,Refreshments,Water bottles for coding sprint,300.0,False
+TXN-1010,2026-11-15,Supplies,Notepads and pens,195.0,False
+TXN-1011,2026-11-17,Events,Poster board stand rental,350.0,False
+TXN-1012,2026-11-18,Refreshments,Coffee flasks for judges,410.0,False
+TXN-1013,2026-11-20,Supplies,Extension cord and tape,275.5,False
